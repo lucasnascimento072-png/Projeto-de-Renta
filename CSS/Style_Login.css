@@ -1,0 +1,105 @@
+/* Importando as variáveis do seu root para manter a consistência */
+:root {
+    --cor-principal: #D62828;
+    --cor-btn-hover: #c0392b;
+    --branco: #fff;
+    --preto: #13131a;
+    --fundobg: #010103;
+    --borda: 0.1rem solid #F77F00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, sans-serif;
+    text-transform: none; /* Login não costuma usar capitalize em tudo */
+}
+
+body {
+    background-color: var(--fundobg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container do Modal / Card de Login */
+.modal-content {
+    background-color: var(--preto);
+    border: var(--borda);
+    padding: 4rem;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 0.5rem;
+    text-align: center;
+    position: relative;
+}
+
+.modal-content h3 {
+    color: var(--branco);
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+/* Estilização dos Inputs */
+.modal-content input {
+    width: 100%;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+    background: transparent;
+    border: 0.1rem solid var(--branco);
+    color: var(--branco);
+    font-size: 1.6rem;
+}
+
+.modal-content input:focus {
+    border-color: var(--cor-principal);
+}
+
+/* Botão Entrar */
+.btn {
+    width: 100%;
+    background-color: var(--cor-principal);
+    color: var(--branco);
+    padding: 1rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 2rem;
+}
+
+.btn:hover {
+    background-color: var(--cor-btn-hover);
+    letter-spacing: 0.1rem;
+}
+
+/* Link de Cadastro */
+.modal-content p {
+    color: var(--branco);
+    font-size: 1.4rem;
+}
+
+.modal-content p span {
+    color: var(--cor-principal);
+    cursor: pointer;
+    text-decoration: underline;
+    margin-left: 0.5rem;
+}
+
+/* Botão de Fechar (X) */
+.modal-content button:last-child {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    color: var(--branco);
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.modal-content button:last-child:hover {
+    color: var(--cor-principal);
+}

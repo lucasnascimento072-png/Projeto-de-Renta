@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lá Chapa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" href="">
+    <link rel="stylesheet" href="/CSS/Style_Principal.css">
+    <link rel="shortcut icon" href="/IMG/iconPrinc.png" type="image/x-icon">
+</head>
+<body>
+
+<header>
+    <h1>La Chapa</h1>
+
+    <div class="carrinho-btn" onclick="abrirCarrinho()">
+        🛒 Carrinho (<span id="contador">0</span>)
+    </div>
+</header>
+
+<main>
+
+<!-- CATEGORIAS PRINCIPAIS -->
+<section class="categorias" id="categorias">
+    <div class="categoria-card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Hambúrgueres</h3>
+        <button onclick="abrirCategoria('hamburguer')">Ver opções</button>
+    </div>
+
+    <div class="categoria-card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Pizzas</h3>
+        <button onclick="abrirCategoria('pizza')">Ver opções</button>
+    </div>
+
+    <div class="categoria-card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Bebidas</h3>
+        <button onclick="abrirCategoria('bebida')">Ver opções</button>
+    </div>
+</section>
+
+<!-- SUBCATEGORIAS -->
+<section class="subcategorias esconder" id="subcategorias">
+    <button class="voltar" onclick="voltarCategorias()">⬅ Voltar</button>
+    <div id="botoesSub"></div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="produtos esconder" id="produtos">
+    <button class="voltar" onclick="voltarSubcategorias()">⬅ Voltar</button>
+    <div class="produtos-container" id="listaProdutos"></div>
+</section>
+
+</main>
+
+<!-- CARRINHO -->
+<div class="carrinho" id="carrinho">
+    <h2>🛒 Seu Carrinho</h2>
+    <div id="itens"></div>
+    <h3>Total: R$ <span id="total">0</span></h3>
+
+    <button onclick="finalizarPedido()">Finalizar Pedido</button>
+    <button class="cancelar" onclick="cancelarPedido()">Cancelar Pedido</button>
+    <button onclick="fecharCarrinho()">Fechar</button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+<script src="/js/Js_Produto.js"></script>
+</body>
+</html>

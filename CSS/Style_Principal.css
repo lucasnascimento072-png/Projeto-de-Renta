@@ -1,0 +1,353 @@
+:root {
+    --cor-principal: #D62828;
+    --cor-btn-hover: #c0392b;
+    --branco: #fff;
+    --preto: #13131a;
+    --fundobg: #010103;
+    --borda: 0.1rem solid #F77F00;
+    font-size: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+    font-family: Verdana;
+}
+
+body {
+    background-color: var(--fundobg);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--borda);
+    background-color: var(--fundobg);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    min-height: 70px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: var(--branco);
+}
+
+.navbar a:hover {
+    color: var(--cor-principal);
+    border-bottom: 0.1rem solid var(--cor-principal);
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+.icones a{
+    text-decoration: none;
+}
+.icones img {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icones img:hover {
+    border-radius: 100%;
+    background-color: var(--cor-principal);
+}
+
+.btn {
+    background-color: var(--cor-principal);
+    color: var(--branco);
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    display: inline-block;
+
+}
+
+.btn:hover {
+    background-color: var(--cor-btn-hover);
+    letter-spacing: 0.1rem;
+    color: var(--preto);
+}
+
+.home-container {
+    background: url(/img/fundo.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.conteudo {
+    max-width: 60rem;
+}
+
+.conteudo h3 {
+    color: var(--branco);
+    font-size: 6rem;
+}
+
+.conteudo p {
+    color: var(--branco);
+    font-size: 2rem;
+    font-weight: 100;
+    line-height: 1.8;
+    padding: 1rem 0;
+}
+
+/*sobre*/
+.titulo {
+    font-size: 3rem;
+    color: var(--cor-principal);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+}
+
+.titulo span {
+    color: var(--branco);
+    text-transform: uppercase;
+}
+
+.sobre .card {
+    display: flex;
+    align-items: center;
+    background-color: var(--preto);
+    gap: 1.5rem;
+}
+
+.sobre .card .texto {
+    padding: 2rem;
+}
+
+.sobre .card .texto h3 {
+    font-size: 3rem;
+    color: var(--branco);
+}
+
+
+.sobre .card .texto p {
+    font-size: 1.6rem;
+    color: var(--branco);
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+/*menu*/
+.menu .Box-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.5rem;
+
+}
+
+.menu .Box-cards .box {
+    text-align: center;
+    border: var(--borda);
+    padding: 5rem;
+    cursor: pointer;
+
+}
+/* ===== MODAL LOGIN ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Caixa do modal */
+.modal-conteudo {
+    background: var(--preto);
+    border: var(--borda);
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 380px;
+    padding: 3rem 2.5rem;
+    position: relative;
+    animation: fadeModal 0.10s ease;
+}
+
+/* Animação suave */
+@keyframes fadeModal {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Botão fechar */
+.fechar {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2.5rem;
+    color: var(--branco);
+    cursor: pointer;
+}
+
+.fechar:hover {
+    color: var(--cor-principal);
+}
+.troca-form {
+    margin-top: 1.5rem;
+    text-align: center;
+    color: var(--branco);
+    font-size: 1.4rem;
+}
+
+.troca-form span {
+    color: var(--cor-principal);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.troca-form span:hover {
+    text-decoration: underline;
+}  
+
+
+/* Título */
+.modal-conteudo h2 {
+    text-align: center;
+    color: var(--cor-principal);
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+/* Inputs */
+.modal-conteudo form input {
+    width: 100%;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+    background: var(--fundobg);
+    color: var(--branco);
+    border-radius: .5rem;
+    font-size: 1.5rem;
+}
+
+.modal-conteudo form input::placeholder {
+    color: #aaa;
+}
+
+/* Botão */
+.modal-conteudo form button {
+    width: 100%;
+    padding: 1.2rem;
+    background: var(--cor-principal);
+    color: var(--branco);
+    font-size: 1.6rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.modal-conteudo form button:hover {
+    background: var(--cor-btn-hover);
+    color: var(--preto);
+}
+/*CADASTRO*/
+
+/*======================================================*/
+.menu .Box-cards .box img {
+    width: 100%;
+    /* Faz a imagem ocupar toda a largura do card */
+    height: 20rem;
+    /* Define uma altura fixa padrão */
+    object-fit: cover;
+    /* CORTA a imagem para preencher o espaço sem esticar */
+    border-radius: .5rem;
+    /* Opcional: arredonda os cantos da imagem */
+    margin-bottom: 1rem;
+}
+
+.menu .Box-cards .box h3 {
+    color: var(--branco);
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.menu .Box-cards .box .preco {
+    color: var(--branco);
+    font-size: 2.5rem;
+    padding: 0.5rem 0;
+}
+
+.menu .Box-cards .box span {
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    font-weight: lighter;
+    color: #a5a5a5;
+}
+
+.menu .Box-cards .box:hover {
+    background-color: var(--branco);
+}
+
+.menu .Box-cards .box:hover>* {
+    color: var(--fundobg);
+}
+
+.Endereço {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer {
+    text-align: center;
+    border-top: var(--borda);
+
+}
+
+.footer .rede {
+    padding: 1rem;
+}
+
+.footer .rede img {
+    margin: 0.3rem;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.footer .rede img:hover {
+    background-color: var(--cor-principal);
+}
+
+

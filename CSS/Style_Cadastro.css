@@ -1,0 +1,163 @@
+:root {
+    --cor-principal: #D62828;
+    --cor-btn-hover: #c0392b;
+    --branco: #fff;
+    --preto: #13131a;
+    --fundobg: #010103;
+    --borda: 0.4rem solid #F77F00;
+    font-size: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+    font-family: Verdana;
+}
+/* Estilização específica dos campos de entrada */
+
+.box-form {
+    background-color: var(--preto);
+    padding: 4rem;
+    border: var(--borda);
+    border-radius: 0.5rem;
+    width: 100%;
+    max-width: 50rem;
+    margin: 10rem auto; /* Espaço para o header fixo */
+    padding: 5rem;
+}
+
+
+body {
+    background-color: var(--fundobg);
+}
+
+
+.icones img {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icones img:hover {
+    width: 40px;
+    height: 40px;
+    background-color: var(--cor-principal);
+}
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--borda);
+    background-color: var(--fundobg);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    min-height: 70px;
+}
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: var(--branco);
+}
+
+.navbar a:hover {
+    color: var(--cor-principal);
+    border-bottom: 0.1rem solid var(--cor-principal);
+    padding-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.box-form .titulo{
+    margin: auto;
+    text-align: center;
+
+}
+.inputBox {
+    position: relative;
+    margin-bottom: 3rem; /* Substitui o excesso de <br> */
+}
+
+.inputUser {
+    width: 100%;
+    background: none;
+    border-bottom: 0.1rem solid var(--branco);
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    color: var(--branco);
+    text-transform: none; /* Evita que o email/senha fiquem em Caps Lock */
+}
+.titulo {
+    font-size: 3rem;
+    color: var(--cor-principal);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 5rem;
+    padding-bottom: 2.5rem;
+}
+
+.titulo span {
+    color: var(--branco);
+    text-transform: uppercase;
+}
+
+.btn {
+    background-color: var(--cor-principal);
+    color: var(--branco);
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    display: inline-block;
+
+}
+
+.btn:hover {
+    background-color: var(--cor-btn-hover);
+    letter-spacing: 0.1rem;
+    color: var(--preto);
+}
+
+.anima {
+    position: absolute;
+    top: 1rem;
+    left: 0;
+    font-size: 1.6rem;
+    color: #a5a5a5;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+/* Lógica da Animação: Sobe o label ao focar ou preencher */
+.inputUser:focus ~ .anima,
+.inputUser:valid ~ .anima {
+    top: -1.5rem;
+    font-size: 1.2rem;
+    color: var(--cor-principal);
+}
+
+/* Ajuste de foco na borda inferior */
+.inputUser:focus {
+    border-bottom: 0.2rem solid var(--cor-principal);
+}
+
+/* Ajuste da Home para centralizar o form */
+.home-container section {
+    justify-content: center;
+}
